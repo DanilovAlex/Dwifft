@@ -1,4 +1,4 @@
-// swift-tools-version:5.1
+// swift-tools-version: 6.0
 //
 
 import PackageDescription
@@ -6,9 +6,7 @@ import PackageDescription
 let package = Package(
     name: "Dwifft",
     platforms: [
-        .iOS(.v8),
-        .tvOS(.v9),
-        .macOS(.v10_11)
+        .iOS(.v15),
     ],
     products: [
         .library(name: "Dwifft", targets: ["Dwifft"])
@@ -16,5 +14,5 @@ let package = Package(
     targets: [
         .target(name: "Dwifft", path: "Dwifft")
     ],
-    swiftLanguageVersions: [.v5]
+    swiftLanguageModes: [.v5]
 )
